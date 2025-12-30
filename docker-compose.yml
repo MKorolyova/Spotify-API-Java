@@ -1,0 +1,13 @@
+services:
+
+  postgres:
+    container_name: postgresJamYapsDB
+    image: postgres:18
+    environment:
+      POSTGRES_DB: postgresJamYapsDB
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./db:/var/lib/postgresql
